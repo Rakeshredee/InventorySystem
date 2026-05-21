@@ -1,0 +1,41 @@
+<div class="form-container">
+
+    <h1>Add Product</h1>
+
+    <form (ngSubmit)="addProduct()">
+
+        <input
+            type="text"
+            placeholder="Product Name"
+            [(ngModel)]="product.name"
+            name="name"
+        >
+
+        <input
+            type="number"
+            placeholder="Price"
+            [(ngModel)]="product.price"
+            name="price"
+        >
+
+        <input
+            type="number"
+            placeholder="Quantity"
+            [(ngModel)]="product.quantity"
+            name="quantity"
+        >
+
+        <input
+            type="number"
+            placeholder="Reorder Level"
+            [(ngModel)]="product.reorder_level"
+            name="reorder_level"
+        >
+
+        <button type="submit">
+            Add Product
+        </button>
+
+    </form>
+
+</div>

@@ -1,0 +1,29 @@
+.container{
+    width:90%;
+    max-width:400px;
+    margin:60px auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    margin:20px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    background:#dc2626;
+    color:white;
+    border-radius:8px;
+    margin-top:10px;
+    cursor:pointer;
+}

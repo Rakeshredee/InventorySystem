@@ -1,0 +1,21 @@
+<div class="sale-container">
+
+  <h1>Sale Product</h1>
+
+  <input
+    type="number"
+    placeholder="Enter Product ID"
+    [(ngModel)]="id"
+  >
+
+  <input
+    type="number"
+    placeholder="Enter Sold Quantity"
+    [(ngModel)]="quantity"
+  >
+
+  <button (click)="submitSale()">
+    Submit Sale
+  </button>
+
+</div>

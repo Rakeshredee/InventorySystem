@@ -1,0 +1,55 @@
+<div class="form-container">
+
+    <h1>Update Product</h1>
+
+    <div class="top-section">
+
+        <input
+            type="number"
+            placeholder="Enter Product ID"
+            [(ngModel)]="id"
+        >
+
+        <button (click)="getProduct()">
+            Fetch Product
+        </button>
+
+    </div>
+
+    <form (ngSubmit)="updateProduct()">
+
+        <input
+            type="text"
+            placeholder="Product Name"
+            [(ngModel)]="product.name"
+            name="name"
+        >
+
+        <input
+            type="number"
+            placeholder="Price"
+            [(ngModel)]="product.price"
+            name="price"
+        >
+
+        <input
+            type="number"
+            placeholder="Quantity"
+            [(ngModel)]="product.quantity"
+            name="quantity"
+        >
+
+        <input
+            type="number"
+            placeholder="Reorder Level"
+            [(ngModel)]="product.reorder_level"
+            name="reorder_level"
+        >
+
+        <button type="submit">
+            Update Product
+        </button>
+
+    </form>
+
+</div>
